@@ -1,0 +1,11 @@
+{
+  "min_version": "1.0.0",
+  "force_update": false,
+  "force_update_message": "A new version of QR SafeCode is required. Please update to continue.",
+  "app_store_url": "https://apps.apple.com/app/qr-safecode/id6761138780",
+  "ads": {
+    "enabled": false,
+    "show_to_premium": false,
+    "banners": []
+  }
+}
