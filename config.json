@@ -1,15 +1,17 @@
 {
   "min_version": "1.0.0",
   "force_update": false,
-  "force_update_message": "A new version of QR SafeCode is required. Please update to continue.",
+  "force_update_message": "A critical update is available. Please update QR SafeCode to continue.",
   "app_store_url": "https://apps.apple.com/app/qr-safecode/id6761138780",
   "ads": {
     "enabled": true,
     "show_to_premium": false,
     "banners": [
       {
-        "id": "panowise_promo",
-        "image_url": "https://fcch2026.github.io/qrsafe/ads/panowise.png",
+        "id": "panowise_2026",
+        "title": "Try Panowise",
+        "description": "Create stunning carousel posts for Instagram, TikTok, and more. Free to download!",
+        "image_url": "",
         "action_url": "https://apps.apple.com/app/panowise",
         "start_date": "2026-01-01",
         "end_date": "2027-12-31",
